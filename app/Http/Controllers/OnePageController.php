@@ -13,7 +13,7 @@ class OnePageController extends Controller
 
         //Passer les paramètres, inclure les fichiers CSS :
         return view('onepage', [
-            'pageTitle' => "Jardicare - Jardinier & Entrepreneur de jardin à Ottignies, Louvain-La-Neuve, Wavre, Lasne, Rixensart",
+            'pageTitle' => "Jardinier à Ottignies et Wavre | JardiCare",
             'metaDesc' => "Jardicare, le site de Olivier Defosseux, jardinier et entrepreneur de jardin en Brabant wallon. Entretien de jardin, taille de haies, aménagement paysager à Ottignies, Louvain-la-Neuve, Wavre, Rixensart, Lasne.",
             'metaKeyWords' => "Jardicare, jardinier Ottignies, jardinier Louvain-la-Neuve, jardinier Wavre, entrepreneur de jardin Brabant wallon, entretien jardin, taille haies, aménagement paysager, tonte gazons, plantations, élagage.",
             'resetCss' => "assets/css/reset.css",
