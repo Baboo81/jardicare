@@ -5,24 +5,25 @@ return [
         'accueil' => "Accueil",
         'services' => "Services",
         'realisations' => "Réalisations",
-        'a_propos' => "Á propos",
+        'a_propos' => "À propos",
         'contact' => "Contact",
     ],
     'banner' => [
-        'banner_title' => "Prenez soin de votre jardin, nous faisons le reste !",
+        // H1 principal : activité et localisation prioritaire.
+        'banner_title' => "Jardinier et entrepreneur de jardin à Ottignies-Louvain-la-Neuve",
     ],
     'accueil' => [
-        'main_title' => "Que vous propose Jardi CARE ?",
-        'txt' => "Confiez-nous vos extérieurs et profitez d’un jardin toujours impeccable, sans contraintes. De la tonte à la taille, en passant par l’entretien des massifs et le nettoyage saisonnier, nous mettons notre savoir-faire au service de la beauté et de la valeur de votre propriété. Avec un suivi régulier et des prestations adaptées, votre jardin reste net, accueillant et facile à vivre toute l’année.",
+        'main_title' => "Votre spécialiste de l'entretien de jardins dans le Brabant wallon",
+        'txt' => "Prenez soin de votre jardin, nous faisons le reste ! JardiCare vous accompagne dans l'entretien et l'aménagement de vos espaces verts à Ottignies-Louvain-la-Neuve, Wavre, Limal, Rixensart et Lasne. De la tonte de pelouse à la taille des haies, en passant par l'entretien des massifs et le nettoyage saisonnier, nous mettons notre savoir-faire au service de votre propriété. Grâce à des interventions ponctuelles ou régulières, profitez d'un jardin accueillant et agréable à vivre toute l'année.",
         'img' => "assets/img/accueil/accueilPicto.svg",
     ],
     'services' => [
-        'main_title' => "Nos services",
+        'main_title' => "Nos services de jardinage",
         'cards' => [
             [
                 'img' => "assets/img/services/entretien.jpg",
-                'title' => "Entretien de jardins",
-                'p1' => "Nous prenons soin de votre jardin et de vos espaces verts, quelle que soit la taille de votre propriété.",
+                'title' => "Entretien de jardins et espaces verts",
+                'p1' => "JardiCare prend soin de votre jardin et de vos espaces verts, quelle que soit la taille de votre propriété. Nous adaptons nos interventions aux besoins de votre jardin et aux saisons.",
                 'p2' => "Nos prestations incluent :",
                 'ul' => [
                     "Taille des arbustes, haies et plantes diverses",
@@ -34,38 +35,38 @@ return [
             ],
             [
                 'img' => "assets/img/services/plantations.jpg",
-                'title' => "Plantations",
-                'p1' => "Pour la plantation de vos jardins, nous privilégions des plantes persistantes et florifères. Le choix des espèces, ainsi que leurs tailles et couleurs, est naturellement adapté à vos goûts et à vos envies.",
-                'p2' => "Nos contrats d'entretiens sur mesure :",
+                'title' => "Plantations et aménagements de jardins",
+                'p1' => "Pour aménager vos massifs et réaliser vos plantations, nous privilégions les plantes persistantes et florifères. Le choix des espèces, de leurs tailles et de leurs couleurs est adapté à vos goûts et à vos envies.",
+                'p2' => "Nos formules d'entretien sur mesure :",
                 'ul' => [
                     "Contrat annuel",
-                    "Contrat ponctuel",
+                    "Intervention ponctuelle",
                 ],
             ],
             [
                 'img' => "assets/img/services/pelouses.jpg",
-                'title' => "Créations de pelouses",
-                'p1' => "Offrez-vous une pelouse parfaite en un temps record !",
-                'p2' => "Si le semis reste la méthode traditionnelle, le gazon en rouleaux vous permet d'obtenir une pelouse luxuriante et prête à l'emploi en seulement 24 heures.",
-                'p3' => "Rapide, pratique et spectaculaire, c'est la solution idéale pour transformer votre jardin sans attendre.",
+                'title' => "Création de pelouses",
+                'p1' => "Vous souhaitez créer une nouvelle pelouse dans votre jardin ? JardiCare vous accompagne dans votre projet.",
+                'p2' => "Du semis traditionnel à la pose de gazon en rouleaux, nous vous proposons une solution adaptée à votre extérieur.",
+                'p3' => "Le gazon en rouleaux offre un résultat visuel rapide. Un entretien adapté et un temps d'enracinement restent nécessaires avant une utilisation normale de la pelouse.",
             ],
         ],
     ],
     'a_propos' => [
-    'main_title' => "À propos",
-    'paragraphs' => [
-        "Amoureux de la nature depuis toujours, j'ai choisi de faire de ma passion pour le jardinage mon métier. Chaque jardin est pour moi un espace unique, vivant et inspirant, qui mérite toute mon attention et mon savoir-faire.",
-        "Mon objectif est simple : vous offrir un extérieur à votre image, où il fait bon vivre et se ressourcer. Taille, entretien, aménagements ou créations sur mesure, je mets mon expérience et mon exigence de qualité au service de vos espaces verts.",
-        "Parce qu'un jardin bien entretenu est bien plus qu'un décor, c'est un lieu de vie, de partage et de sérénité, je m'engage à travailler avec soin, professionnalisme et respect de l'environnement.",
+        'main_title' => "Découvrez votre jardinier professionnel",
+        'paragraphs' => [
+            "Amoureux de la nature depuis toujours, j'ai choisi de faire de ma passion pour le jardinage mon métier. Chaque jardin est pour moi un espace unique, vivant et inspirant, qui mérite toute mon attention et mon savoir-faire.",
+            "Mon objectif est simple : vous offrir un extérieur à votre image, où il fait bon vivre et se ressourcer. Taille, entretien, aménagements ou créations sur mesure, je mets mon expérience et mon exigence de qualité au service de vos espaces verts.",
+            "Parce qu'un jardin bien entretenu est bien plus qu'un décor, c'est un lieu de vie, de partage et de sérénité, je m'engage à travailler avec soin, professionnalisme et respect de l'environnement.",
         ],
     ],
     'contact' => [
-        'main_title' => "Contactez-nous",
+        'main_title' => "Contactez JardiCare pour votre projet de jardin",
     ],
     'footer' => [
-        'webmaster' =>[
+        'webmaster' => [
             'name' => "Kenko-web - 2025",
             'url' => "https://kenko-web.be",
-        ]
-    ]
+        ],
+    ],
 ];
