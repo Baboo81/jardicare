@@ -5,6 +5,15 @@
 
     RewriteEngine On
 
+    # SEO : redirection de www vers le domaine canonique
+    RewriteCond %{HTTP_HOST} ^www\.jardicare\.be$ [NC]
+    RewriteRule ^ https://jardicare.be%{REQUEST_URI} [R=301,L]
+
+    # SEO : redirection HTTP vers HTTPS
+    RewriteCond %{HTTP_HOST} ^jardicare\.be$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteRule ^ https://jardicare.be%{REQUEST_URI} [R=301,L]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
